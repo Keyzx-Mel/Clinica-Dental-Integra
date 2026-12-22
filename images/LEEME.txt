@@ -1,0 +1,8 @@
+Fotos de la plantilla DentalCare. Guarda cada imagen con estos nombres (.jpg):
+  hero.jpg         Banner principal, horizontal 21:9 (1800 x 770 px). Ej.: dentista con paciente o la clínica
+  tratamiento.jpg  Tarjeta grande de tratamientos (900 x 700 px)
+  antes.jpg        Comparador: foto ANTES  (mismo encuadre que despues.jpg, 1200 x 900 px)
+  despues.jpg      Comparador: foto DESPUÉS (1200 x 900 px)
+  clinica.jpg      Sección nosotros (900 x 700 px)
+  doctor-1.jpg, doctor-2.jpg, doctor-3.jpg   Equipo (600 x 700 px)
+Mientras no existan se muestra un espacio reservado. Usa imágenes optimizadas (menos de 200 KB cada una).

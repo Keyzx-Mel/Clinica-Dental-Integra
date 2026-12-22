@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>MJ Estudio | Clínica dental</title>
+<meta name="description" content="Clínica dental con atención personalizada: limpieza, ortodoncia, blanqueamiento e implantes. Agenda tu cita por WhatsApp.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0284c7">
+<link rel="icon" href="icons/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="top">
+  <div class="wrap">
+    <div class="l">
+      <span><img src="icons/light/phone.svg" alt=""><a data-tel><span data-c="phone"></span></a></span>
+      <span><img src="icons/light/map-pin.svg" alt=""><span data-c="address"></span></span>
+    </div>
+    <div class="r"><span><img src="icons/light/clock.svg" alt=""><span data-hours style="display:inline-flex;gap:14px"></span></span></div>
+  </div>
+</div>
+
+<header>
+  <div class="wrap bar">
+    <a href="#inicio" class="logo"><img src="icons/logo.svg" alt="" width="38" height="38"><span data-c="name"></span></a>
+    <button id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav"><i></i></button>
+    <nav id="nav">
+      <a href="#servicios">Tratamientos</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#equipo">Equipo</a>
+      <a href="#preguntas">Preguntas</a>
+      <a href="#contacto">Contacto</a>
+      <a class="btn btn-p" data-wa="Hola {n}, quisiera agendar una cita.">Agendar cita</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<!-- Hero -->
+<section class="hero" id="inicio">
+  <div class="wrap hc">
+    <span class="eyebrow">Odontología moderna y cercana</span>
+    <h1>Una sonrisa sana <em>lo cambia todo</em></h1>
+    <p class="lead">Tratamientos para toda la familia, con diagnóstico claro, materiales certificados y atención sin dolor ni esperas.</p>
+    <div class="cta">
+      <a class="btn btn-p" data-wa="Hola {n}, quisiera agendar una cita."><img src="icons/social/whatsapp.svg" alt="">Agendar por WhatsApp</a>
+      <a class="btn btn-o" href="#servicios">Ver tratamientos</a>
+    </div>
+  </div>
+  <div class="wrap banner">
+    <figure class="ph"><span>Imagen principal, horizontal<br>images/hero.jpg</span><img src="images/hero.jpg" alt="Atención en la clínica dental" onerror="this.remove()"></figure>
+    <form id="qbook" class="qbar">
+      <div><label for="qn">Nombre</label><input id="qn" required placeholder="Tu nombre" autocomplete="name"></div>
+      <div><label for="qs">Tratamiento</label><select id="qs"><option>Consulta general</option><option>Limpieza dental</option><option>Ortodoncia</option><option>Blanqueamiento</option><option>Implantes dentales</option><option>Odontopediatría</option></select></div>
+      <div><label for="qd">Fecha preferida</label><input id="qd" type="date"></div>
+      <button class="btn btn-p" type="submit">Pedir cita</button>
+    </form>
+  </div>
+  <div class="wrap trow">
+    <div><b>+5 000</b><span>Pacientes atendidos</span></div>
+    <div><b>15 años</b><span>De experiencia</span></div>
+    <div><b>4,9 / 5</b><span>Valoración promedio</span></div>
+  </div>
+</section>
+
+<!-- Confianza -->
+<section class="trust">
+  <div class="wrap"><ul>
+    <li><img src="icons/experiencia.svg" alt="">Especialistas titulados<small>Colegiados y certificados</small></li>
+    <li><img src="icons/tecnologia.svg" alt="">Tecnología digital<small>Radiografías y escáner 3D</small></li>
+    <li><img src="icons/salud.svg" alt="">Bioseguridad total<small>Esterilización garantizada</small></li>
+    <li><img src="icons/equipo.svg" alt="">Toda la familia<small>Niños, adultos y mayores</small></li>
+  </ul></div>
+</section>
+
+<!-- Servicios -->
+<section class="sec" id="servicios">
+  <div class="wrap">
+    <div class="head rv"><span class="eyebrow">Tratamientos</span><h2>Todo lo que tu sonrisa necesita</h2><p>Desde una limpieza de control hasta rehabilitación completa, con un plan claro y precios transparentes.</p></div>
+    <div class="bento">
+      <article class="bx bx-big rv"><figure class="ph"><span>Foto del tratamiento<br>images/tratamiento.jpg</span><img src="images/tratamiento.jpg" alt="Ortodoncia" loading="lazy" onerror="this.remove()"></figure><div class="bt"><span class="pill">El más solicitado</span><h3>Ortodoncia</h3><p>Brackets metálicos, estéticos y alineadores transparentes, con seguimiento mensual y resultados visibles.</p><a data-wa="Hola {n}, me interesa Ortodoncia.">Consultar por WhatsApp</a></div></article>
+      <article class="bx rv"><img src="icons/limpieza.svg" alt=""><h3>Limpieza dental</h3><p>Sarro y manchas fuera con ultrasonido.</p><a data-wa="Hola {n}, me interesa una Limpieza dental.">Consultar</a></article>
+      <article class="bx rv"><img src="icons/blanqueamiento.svg" alt=""><h3>Blanqueamiento</h3><p>Varios tonos más claro en una sesión.</p><a data-wa="Hola {n}, me interesa el Blanqueamiento dental.">Consultar</a></article>
+      <article class="bx rv"><img src="icons/implantes.svg" alt=""><h3>Implantes</h3><p>Recupera piezas con aspecto natural.</p><a data-wa="Hola {n}, me interesan los Implantes dentales.">Consultar</a></article>
+      <article class="bx rv"><img src="icons/odontopediatria.svg" alt=""><h3>Odontopediatría</h3><p>Trato amable para los más pequeños.</p><a data-wa="Hola {n}, me interesa Odontopediatría.">Consultar</a></article>
+      <article class="bx bx-wide rv"><img src="icons/general.svg" alt=""><div><h3>Odontología general</h3><p>Evaluación completa, curaciones y controles periódicos para prevenir problemas mayores.</p></div><a class="go" data-wa="Hola {n}, me interesa Odontología general.">Consultar</a></article>
+      <article class="bx bx-cta rv"><h3>Primera evaluación</h3><p>Revisión, diagnóstico y plan de tratamiento por escrito.</p><a class="btn" data-wa="Hola {n}, quisiera reservar una evaluación.">Reservar evaluación</a></article>
+    </div>
+  </div>
+</section>
+
+<!-- Nosotros -->
+<section class="sec soft" id="nosotros">
+  <div class="wrap about">
+    <figure class="ph rv"><span>Imagen de la clínica<br>images/clinica.jpg</span><img src="images/clinica.jpg" alt="Interior de la clínica" loading="lazy" onerror="this.remove()"></figure>
+    <div class="rv">
+      <span class="eyebrow">Sobre nosotros</span>
+      <h2>Una clínica pensada para que te sientas tranquilo</h2>
+      <p style="margin-top:16px;font-size:17px">Combinamos experiencia clínica con un trato cercano. Te explicamos cada paso, respetamos tus tiempos y cuidamos tu presupuesto.</p>
+      <ul class="checks">
+        <li><img src="icons/check.svg" alt="">Diagnóstico claro y plan de tratamiento por escrito</li>
+        <li><img src="icons/check.svg" alt="">Instrumental esterilizado y materiales certificados</li>
+        <li><img src="icons/check.svg" alt="">Facilidades de pago y atención por cita sin esperas</li>
+      </ul>
+      <a class="btn btn-p" data-wa="Hola {n}, quisiera una evaluación inicial.">Reservar evaluación</a>
+    </div>
+  </div>
+</section>
+
+<!-- Antes y después -->
+<section class="sec" id="resultados">
+  <div class="wrap ba">
+    <div class="rv">
+      <span class="eyebrow">Resultados reales</span>
+      <h2>El antes y el después de una sonrisa</h2>
+      <p style="margin-top:16px;font-size:17px">Desliza para comparar. Cada caso se planifica con un diagnóstico previo y se acompaña hasta el final.</p>
+      <ul class="checks"><li><img src="icons/check.svg" alt="">Plan de tratamiento personalizado</li><li><img src="icons/check.svg" alt="">Materiales de alta durabilidad</li><li><img src="icons/check.svg" alt="">Garantía escrita en cada tratamiento</li></ul>
+      <a class="btn btn-p" data-wa="Hola {n}, quisiera una evaluación para mi caso.">Quiero mi evaluación</a>
+    </div>
+    <div class="cmp rv" id="cmp">
+      <figure class="ph a"><span>Foto después<br>images/despues.jpg</span><img src="images/despues.jpg" alt="Sonrisa después del tratamiento" loading="lazy" onerror="this.remove()"></figure>
+      <figure class="ph b"><span>Foto antes<br>images/antes.jpg</span><img src="images/antes.jpg" alt="Sonrisa antes del tratamiento" loading="lazy" onerror="this.remove()"></figure>
+      <i class="ln"></i><i class="kn"></i>
+      <em class="lb l">Antes</em><em class="lb r">Después</em>
+      <input type="range" min="0" max="100" value="50" aria-label="Comparar antes y después">
+    </div>
+  </div>
+</section>
+
+<!-- Equipo -->
+<section class="sec soft team" id="equipo">
+  <div class="wrap">
+    <div class="head rv"><span class="eyebrow">Nuestro equipo</span><h2>Especialistas en quienes confiar</h2></div>
+    <div class="grid3">
+      <article class="card rv"><figure class="ph"><span>images/doctor-1.jpg</span><img src="images/doctor-1.jpg" alt="Doctor 1" loading="lazy" onerror="this.remove()"></figure><div class="info"><h3>Dra. María José Díaz</h3><div class="role">Cirujana dentista, directora</div><p>Rehabilitación oral e implantes. COP 56378.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- Pasos -->
+<section class="sec">
+  <div class="wrap">
+    <div class="head rv"><span class="eyebrow">Así de simple</span><h2>Tu cita en tres pasos</h2></div>
+    <div class="steps">
+      <div class="step rv"><h3>Escríbenos</h3><p>Cuéntanos qué necesitas por WhatsApp y elige el horario que mejor te quede.</p></div>
+      <div class="step rv"><h3>Evaluación</h3><p>Revisamos tu caso, te explicamos las opciones y entregamos un presupuesto claro.</p></div>
+      <div class="step rv"><h3>Tratamiento</h3><p>Comenzamos con seguimiento cercano hasta lograr la sonrisa que buscas.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonios -->
+<section class="sec soft">
+  <div class="wrap">
+    <div class="head rv"><span class="eyebrow">Opiniones</span><h2>Lo que dicen nuestros pacientes</h2></div>
+    <div class="grid3">
+      <article class="t rv"><div class="stars"><img src="icons/star.svg" alt=""><img src="icons/star.svg" alt=""><img src="icons/star.svg" alt=""><img src="icons/star.svg" alt=""><img src="icons/star.svg" alt=""></div><p>Muy buen servicio, te brinda confianza, seguridad y sobre todo profesionalismo, lo recomiendo.</p><div class="who"><div class="av">Y</div><div><b>Yosdany Olano</b><small>Paciente de ortodoncia</small></div></div></article>
+      <article class="t rv"><div class="stars"><img src="icons/star.svg" alt=""><img src="icons/star.svg" alt=""><img src="icons/star.svg" alt=""><img src="icons/star.svg" alt=""><img src="icons/star.svg" alt=""></div><p>Excelente Doctora, explica todo con mucha paciencia.....súper recomendada!!</p><div class="who"><div class="av">O</div><div><b>Olenka Enciso</b><small>Paciente de ortodoncia</small></div></div></article>
+      <article class="t rv"><div class="stars"><img src="icons/star.svg" alt=""><img src="icons/star.svg" alt=""><img src="icons/star.svg" alt=""><img src="icons/star.svg" alt=""><img src="icons/star.svg" alt=""></div><p>Muy linda la doctora, es muy paciente y un trabajo impecable.</p><div class="who"><div class="av">N</div><div><b>Nelly Mercedes</b><small>Paciente de estética</small></div></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sec" id="preguntas">
+  <div class="wrap">
+    <div class="head center rv" style="text-align:center"><span class="eyebrow">Preguntas frecuentes</span><h2>Resolvemos tus dudas</h2></div>
+    <div class="faq rv">
+      <details><summary>¿La primera consulta tiene costo?</summary><p>La evaluación inicial incluye revisión, diagnóstico y plan de tratamiento. Escríbenos por WhatsApp y te informamos el valor vigente.</p></details>
+      <details><summary>¿Cómo puedo agendar mi cita?</summary><p>Escríbenos por WhatsApp con el botón de la página, indícanos el tratamiento y te confirmamos el horario disponible.</p></details>
+      <details><summary>¿Atienden niños y adultos mayores?</summary><p>Sí, atendemos a toda la familia con especialistas para cada etapa.</p></details>
+      <details><summary>¿Qué formas de pago aceptan?</summary><p>Efectivo, transferencia, billeteras digitales y tarjetas. Consulta por facilidades de pago en tratamientos largos.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- Contacto -->
+<section class="sec soft" id="contacto">
+  <div class="wrap contact">
+    <div class="rv">
+      <span class="eyebrow">Contacto</span>
+      <h2>Visítanos o escríbenos</h2>
+      <div class="cinfo">
+        <div><img src="icons/cita.svg" alt=""><p><b>Horario</b><span data-hours style="display:grid"></span></p></div>
+        <div><img src="icons/salud.svg" alt=""><p><b>Dirección</b><span data-c="address"></span></p></div>
+      </div>
+      <div class="map"><iframe id="mapa" title="Ubicación de la clínica" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+    </div>
+    <form id="form" class="rv">
+      <h3>Agenda tu cita</h3>
+      <p>Completa los datos y te respondemos por WhatsApp.</p>
+      <label for="nombre">Nombre</label><input id="nombre" name="nombre" required autocomplete="name" placeholder="Tu nombre completo">
+      <label for="servicio">Tratamiento</label>
+      <select id="servicio" name="servicio"><option>Consulta general</option><option>Limpieza dental</option><option>Ortodoncia</option><option>Blanqueamiento</option><option>Implantes dentales</option><option>Odontopediatría</option></select>
+      <label for="mensaje">Mensaje (opcional)</label><textarea id="mensaje" name="mensaje" placeholder="Cuéntanos qué necesitas"></textarea>
+      <button class="btn btn-p" type="submit"><img src="icons/social/whatsapp.svg" alt="">Enviar por WhatsApp</button>
+    </form>
+  </div>
+</section>
+
+<section>
+  <div class="wrap" style="margin-top:92px">
+    <div class="ctab rv">
+      <div><h2>Tu mejor sonrisa empieza hoy</h2><p>Reserva tu evaluación y recibe un plan de tratamiento claro, sin compromiso.</p></div>
+      <a class="btn" data-wa="Hola {n}, quisiera reservar una evaluación.">Reservar ahora</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap fg">
+    <div>
+      <a href="#inicio" class="logo"><img src="icons/logo.svg" alt="" width="38" height="38"><span data-c="name"></span></a>
+      <p>Cuidado dental integral para toda la familia, con tecnología moderna y trato cercano.</p>
+      <div id="social"></div>
+    </div>
+    <div><h4>Clínica</h4><ul><li><a href="#nosotros">Nosotros</a></li><li><a href="#equipo">Equipo</a></li><li><a href="#preguntas">Preguntas frecuentes</a></li></ul></div>
+    <div><h4>Tratamientos</h4><ul><li><a href="#servicios">Limpieza dental</a></li><li><a href="#servicios">Ortodoncia</a></li><li><a href="#servicios">Blanqueamiento</a></li><li><a href="#servicios">Implantes</a></li></ul></div>
+    <div class="fc"><h4>Contacto</h4><ul>
+      <li><img src="icons/light/phone.svg" alt=""><a data-tel><span data-c="phone"></span></a></li>
+      <li><img src="icons/light/mail.svg" alt=""><a data-mail><span data-c="email"></span></a></li>
+      <li><img src="icons/light/map-pin.svg" alt=""><span data-c="address"></span></li>
+    </ul></div>
+  </div>
+  <div class="wrap fb">
+    <span>© <span id="year"></span> <span data-c="name"></span>. Todos los derechos reservados.</span>
+    <span>Sitio web diseñado por <a id="built-by" target="_blank" rel="noopener"></a></span>
+  </div>
+</footer>
+
+<a class="wa" data-wa="Hola {n}, quisiera más información." aria-label="Escribir por WhatsApp"><img src="icons/social/whatsapp.svg" alt=""></a>
+
+<script src="js/config.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
